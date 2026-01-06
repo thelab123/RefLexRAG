@@ -1,0 +1,28 @@
+{
+  "name": "agentic-rag",
+  "version": "1.0.0",
+  "description": "Agentic RAG system with reflection architecture for PDF Q&A",
+  "type": "module",
+  "scripts": {
+    "setup": "python setup.py",
+    "backend": "cd backend && python -m uvicorn main:app --reload",
+    "frontend": "cd frontend && npm install && npm run dev",
+    "docker": "docker-compose up -d",
+    "docker-logs": "docker-compose logs -f",
+    "docker-stop": "docker-compose down",
+    "deploy:render": "bash deploy.sh render",
+    "deploy:local": "bash deploy.sh local",
+    "deploy:check": "bash deploy.sh check"
+  },
+  "keywords": [
+    "RAG",
+    "Q&A",
+    "PDF",
+    "LLM",
+    "Reflection",
+    "Agentic",
+    "Vector Search"
+  ],
+  "author": "",
+  "license": "MIT"
+}
